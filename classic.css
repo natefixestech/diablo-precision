@@ -89,6 +89,19 @@ thead th { background: #3b4143; color: #fff; }
 .contact strong { font: 700 30px/1.3 Montserrat, Arial, sans-serif; }
 .contact strong a { text-decoration: none; }
 
+/* Inner pages */
+.top nav a[aria-current] { color: #ff8a4f; border-color: #eb5900; }
+.strip { background: #000; }
+.strip img { width: 100%; max-width: 1200px; height: 170px; margin: 0 auto; object-fit: cover; }
+.inner { display: grid; grid-template-columns: minmax(0, 1fr) 303px; gap: 20px; align-items: start; padding: 28px 20px; }
+.inner h1 { padding: 18px 30px; border-bottom: 1px solid #aeb0aa; font-size: 28px; line-height: 1.25; color: #3b4143; }
+.inner .stats { display: grid; grid-template-columns: 1fr 1fr; background: #30383b url(metal.jpg) center / cover; }
+.inner .stats b { font-size: 27px; }
+.inner .stats .big { font-size: 42px; }
+.photo { width: 100%; max-width: 560px; margin-top: 24px; }
+.after { margin-top: 26px; }
+.directions { padding: 0 30px 30px; font-size: 18px; }
+
 /* Footer */
 footer { background: #7e8386; color: #1f2426; font: 14px/1.6 Montserrat, Arial, sans-serif; }
 footer .wrap { display: grid; grid-template-columns: 215px minmax(0, 1fr) 275px; gap: 20px; }
@@ -107,6 +120,10 @@ footer a { color: #111516; }
   .section { padding: 16px 0 0; }
   .panel h2 { padding: 16px 20px; font-size: 25px; }
   .body { padding: 20px; }
+  .inner { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 16px 0; }
+  .inner h1 { padding: 16px 20px; font-size: 25px; }
+  .strip img { height: 120px; }
+  .directions { padding: 0 20px 24px; }
   footer .wrap { grid-template-columns: minmax(0, 1fr); padding: 24px 20px; }
   footer p { padding: 0; }
   footer .map { display: none; }
