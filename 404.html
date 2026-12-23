@@ -7,28 +7,35 @@
 <title>Page not found | Diablo Precision</title>
 <style>body{margin:0;padding:15vh 28px;background:#1b2023;color:#f2f4f4;font:18px/1.55 Arial,sans-serif}a{color:#ff9a5e}</style>
 <script>
-var pages = {
-  "/home": "",
-  "/home/about": "about.html",
-  "/home/services": "services.html",
-  "/home/services/overview": "services.html",
-  "/home/services/equipment": "facilities.html",
-  "/home/services/materials": "services.html",
-  "/home/services/processes": "services.html",
-  "/home/facilities": "facilities.html",
-  "/home/quality": "quality.html",
-  "/home/industries-served": "industries.html",
-  "/home/contact": "contact.html",
-  "/tour": "facilities.html"
-};
-var path = location.pathname.replace(/\/$/, "");
-if (Object.hasOwn(pages, path)) location.replace("/" + pages[path]);
+var pages = [
+  ["/home/services/equipment", "facilities.html"],
+  ["/home/services", "services.html"],
+  ["/home/facilities", "facilities.html"],
+  ["/home/quality", "quality.html"],
+  ["/home/industries-served", "industries.html"],
+  ["/home/contact", "contact.html"],
+  ["/home/about", "about.html"],
+  ["/home", ""],
+  ["/tour", "facilities.html"]
+];
+var base = location.hostname === "natefixestech.github.io" ? "/diablo-precision" : "";
+var path = location.pathname.toLowerCase().slice(base.length);
+for (var i = 0; i < pages.length; i++) {
+  if ((path + "/").indexOf(pages[i][0] + "/") === 0) {
+    location.replace(base + "/" + pages[i][1]);
+    break;
+  }
+}
+document.addEventListener("DOMContentLoaded", function () {
+  document.getElementById("home").href = base + "/";
+});
 </script>
 </head>
 <body>
 <main>
 <h1>Page not found</h1>
 <p>Call the shop at <a href="tel:+18316340136">(831) 634-0136</a> or email <a href="mailto:info@diabloprecision.com">info@diabloprecision.com</a>.</p>
+<p><a id="home" href="/">Go to the homepage</a></p>
 </main>
 </body>
 </html>
