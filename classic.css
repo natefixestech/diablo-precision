@@ -1,3 +1,5 @@
+@font-face { font-family: Archivo; src: url(archivo.woff2) format("woff2"); font-weight: 400 800; font-stretch: 100% 125%; font-display: swap; }
+
 :root {
   --ink: #1b2023;
   --dark: #15191b;
@@ -82,6 +84,7 @@ thead th { padding-block: 12px; border-bottom: 2px solid var(--ink); }
 
 .phone { font-size: clamp(36px, 5vw, 64px); font-weight: 750; letter-spacing: -0.03em; line-height: 1.1; text-decoration: none; }
 address { font-style: normal; font-size: 20px; }
+address h2 { font-size: 24px; letter-spacing: -0.01em; }
 
 .cta { background: var(--orange); color: var(--dark); }
 .cta .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 60px; padding-block: 64px; }
@@ -100,10 +103,11 @@ footer nav a { padding: 6px 0; text-decoration: none; }
 
 @media (max-width: 900px) {
   .section { padding-block: 68px; }
-  .menu { display: block; }
+  .js .menu { display: block; }
   .top img { width: 126px; height: 56px; }
-  .top nav { display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 0 8px; font-size: 19px; }
-  .top nav.open { display: flex; }
+  .js .top nav { display: none; }
+  .top nav { max-height: calc(100vh - 80px); overflow-y: auto; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 0 8px; font-size: 19px; }
+  .js .top nav.open { display: flex; }
   .top nav a:not(.button) { padding: 12px 0; }
   .top nav .button { margin-top: 10px; text-align: center; }
   .hero { min-height: 300px; }

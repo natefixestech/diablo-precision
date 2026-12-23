@@ -3,29 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Page not found | Diablo Precision</title>
 <style>body{margin:0;padding:15vh 28px;background:#1b2023;color:#f2f4f4;font:18px/1.55 Arial,sans-serif}a{color:#ff9a5e}</style>
 <script>
 var pages = {
   "/home": "",
-  "/home/about": "#about",
-  "/home/services": "#work",
-  "/home/services/overview": "#work",
-  "/home/services/equipment": "#equipment",
-  "/home/services/materials": "#work",
-  "/home/services/processes": "#work",
-  "/home/facilities": "#equipment",
-  "/home/quality": "#quality",
-  "/home/industries-served": "#about",
-  "/home/contact": "#contact",
-  "/tour": "#equipment"
+  "/home/about": "about.html",
+  "/home/services": "services.html",
+  "/home/services/overview": "services.html",
+  "/home/services/equipment": "facilities.html",
+  "/home/services/materials": "services.html",
+  "/home/services/processes": "services.html",
+  "/home/facilities": "facilities.html",
+  "/home/quality": "quality.html",
+  "/home/industries-served": "industries.html",
+  "/home/contact": "contact.html",
+  "/tour": "facilities.html"
 };
 var path = location.pathname.replace(/\/$/, "");
-if (path in pages) location.replace("/" + pages[path]);
+if (Object.hasOwn(pages, path)) location.replace("/" + pages[path]);
 </script>
 </head>
 <body>
+<main>
 <h1>Page not found</h1>
 <p>Call the shop at <a href="tel:+18316340136">(831) 634-0136</a> or email <a href="mailto:info@diabloprecision.com">info@diabloprecision.com</a>.</p>
+</main>
 </body>
 </html>
