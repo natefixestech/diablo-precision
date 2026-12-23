@@ -8,65 +8,98 @@
 <link rel="canonical" href="https://diabloprecision.com/services.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Montserrat:wght@400;700&display=swap">
-<link rel="stylesheet" href="classic.css?v=2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap">
+<link rel="stylesheet" href="classic.css?v=4">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a href="classic.html"><img src="logo.png" width="273" height="121" alt="Diablo Precision, Inc."></a>
-    <nav aria-label="Main">
+    <a href="classic.html"><img src="logo.png" width="273" height="121" alt="Diablo Precision, Inc. home"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="services.html" aria-current="page">Services</a>
       <a href="facilities.html">Facilities</a>
       <a href="quality.html">Quality</a>
-      <a href="industries.html">Industries Served</a>
-      <a href="contact.html">Contact</a>
+      <a href="industries.html">Industries</a>
+      <a class="button" href="contact.html">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
-<div class="strip"><img src="slide-part.jpg" alt=""></div>
-<div class="wrap inner">
-<section><div class="panel">
-  <h1>Services</h1>
-  <div class="body">
-    <p>We machine aluminum, stainless steel, bronze, brass, copper and plastics. If you don’t see your material, contact us. We can source almost anything.</p>
-    <div class="cards">
-      <div><h3>Milling</h3><img src="part-milled.jpg" alt="Milled stainless steel part" loading="lazy"></div>
-      <div><h3>Screwmachine</h3><img src="part-swiss.jpg" alt="Small turned aluminum parts beside a coin" loading="lazy"></div>
-      <div><h3>Turn/mill</h3><img src="part-turnmill.jpg" alt="Turned and milled stainless steel plate" loading="lazy"></div>
+<section class="hero">
+  <img src="photo-turned.jpg" alt="">
+  <div class="wrap"><h1>Services</h1><p>Complex turning and milling, from first prototype to full production.</p></div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="split head">
+      <h2>How we make your part</h2>
+      <p>We machine aluminum, stainless steel, bronze, brass, copper and plastics. If you don’t see your material, <a href="contact.html">contact us</a>. We can source almost anything.</p>
     </div>
-    <dl class="list">
+    <div class="grid">
+      <div class="card"><img src="part-milled.jpg" alt="Milled stainless steel part" loading="lazy"><h3>Milling</h3><p>Horizontal and vertical machining centers with up to 218 tools.</p></div>
+      <div class="card"><img src="part-swiss.jpg" alt="Small turned aluminum parts beside a coin" loading="lazy"><h3>Swiss screwmachine</h3><p>Small, detailed parts from bar up to 32 mm.</p></div>
+      <div class="card"><img src="part-turnmill.jpg" alt="Turned and milled stainless steel plate" loading="lazy"><h3>Turn/mill</h3><p>Turned parts with milled features, from 2-inch bar or an 8-inch chuck.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="wrap">
+    <h2 class="head">How we work with you</h2>
+    <dl class="facts">
       <div><dt>Production</dt><dd>Repeat orders at high or low volume, on equipment set up for your product.</dd></div>
       <div><dt>Prototype</dt><dd>Process documentation, programming, tooling and fixturing for new products.</dd></div>
-      <div><dt>Reverse engineering</dt><dd>We examine your part, document it and re-create it.</dd></div>
+      <div><dt>Reverse engineering</dt><dd>We examine your part, document it and make it again.</dd></div>
       <div><dt>Inspection</dt><dd>We inspect everything we ship, and can inspect your parts too.</dd></div>
       <div><dt>Design for manufacture</dt><dd>We work with your engineers to make the design at the lowest cost.</dd></div>
       <div><dt>JIT and demand pull</dt><dd>Frequent deliveries, so you carry less inventory.</dd></div>
     </dl>
   </div>
-</div></section>
-<aside>
-  <div class="stats">
-    <div><b class="big">18+</b>million<br>parts delivered</div>
-    <div>American Machinist<b>Best</b>machine shop</div>
-    <div>Lot sizes from<b>1 to 300+</b>thousand</div>
-    <div>Ten year<b>99.48%</b>quality record</div>
+</section>
+
+
+<section class="cta">
+  <div class="wrap">
+    <div><h2>Have a difficult part?</h2><p>Tell us what you need made, the material and how many.</p></div>
+    <a class="button" href="tel:+18316340136">Call (831) 634-0136</a>
   </div>
-</aside>
-</div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <img src="footer-logo.gif" width="215" height="304" alt="Made in the USA with American and European sourced raw materials" loading="lazy">
-    <p>DIABLO PRECISION, INC. &nbsp;|&nbsp; 500 Park Center Drive, Suite 8 &nbsp;|&nbsp; Hollister, CA 95023<br><a href="mailto:info@diabloprecision.com">Email Diablo</a> &nbsp;|&nbsp; Phone (831) 634-0136 &nbsp;|&nbsp; Fax (831) 634-0103<br>© 2026 Diablo Precision, Inc. All rights reserved.</p>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=500+Park+Center+Drive+Suite+8+Hollister+CA+95023"><img src="map.gif" width="275" height="324" alt="Directions to Diablo Precision in Hollister, California" loading="lazy"></a>
+    <div>
+      <img class="logo" src="logo.png" width="273" height="121" alt="" loading="lazy">
+      <p>Made in the USA with American and European sourced raw materials.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="quality.html">Quality</a>
+      <a href="industries.html">Industries</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div>
+      <p>500 Park Center Drive, Suite 8<br>Hollister, CA 95023</p>
+      <p><a href="tel:+18316340136">(831) 634-0136</a><br><a href="mailto:info@diabloprecision.com">info@diabloprecision.com</a></p>
+      <p>© 2026 Diablo Precision, Inc.</p>
+    </div>
   </div>
 </footer>
+
+<script>
+var menu = document.querySelector(".menu");
+menu.onclick = function () {
+  var open = document.getElementById("nav").classList.toggle("open");
+  menu.setAttribute("aria-expanded", open);
+};
+</script>
 
 </body>
 </html>

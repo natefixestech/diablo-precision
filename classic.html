@@ -8,103 +8,99 @@
 <link rel="canonical" href="https://diabloprecision.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Montserrat:wght@400;700&display=swap">
-<link rel="stylesheet" href="classic.css?v=2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap">
+<link rel="stylesheet" href="classic.css?v=4">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a href="classic.html"><img src="logo.png" width="273" height="121" alt="Diablo Precision, Inc."></a>
-    <nav aria-label="Main">
+    <a href="classic.html"><img src="logo.png" width="273" height="121" alt="Diablo Precision, Inc. home"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="facilities.html">Facilities</a>
       <a href="quality.html">Quality</a>
-      <a href="industries.html">Industries Served</a>
-      <a href="contact.html">Contact</a>
+      <a href="industries.html">Industries</a>
+      <a class="button" href="contact.html">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
-<div class="banner">
+<section class="hero home">
+  <img src="photo-shop.jpg" alt="">
   <div class="wrap">
-    <img class="slide on" src="slide-shop.jpg" alt="CNC Swiss machines and bar loaders on the shop floor">
-    <img class="slide" src="slide-coolant.jpg" alt="Cutting tool running under coolant">
-    <img class="slide" src="slide-part.jpg" alt="Milled aluminum part">
-    <img class="slide" src="slide-laser.jpg" alt="Laser marking a code onto a part">
-    <h1>The Devil’s in the Details</h1>
-    <div class="boxes">
-      <a href="about.html"><p>Providing customers an integrated, yet externalized source of complex, critical-to-function precision machined components.</p><b>Diablo company overview</b></a>
-      <a href="services.html"><p>Complex turning and milling in all materials.</p><b>Learn about our services</b></a>
-      <a href="facilities.html"><p>See the machines and inspection equipment behind the parts.</p><b>View our facilities</b></a>
-    </div>
-    <div class="dots" aria-label="Choose a photo"></div>
+    <h1>The devil’s in the details</h1>
+    <p>Complex, close-tolerance metal and plastic parts, machined to print in Hollister, California.</p>
+    <div class="actions"><a class="button" href="contact.html">Contact us</a><a class="button ghost" href="services.html">See our services</a></div>
   </div>
-</div>
+</section>
 
-<div class="wrap home">
-  <section class="lead">
+<section class="section">
+  <div class="wrap split">
     <h2>We take the pain out of your difficult projects</h2>
-    <h3>The highest-quality machined parts in the shortest amount of time</h3>
-    <p>Diablo Precision manufactures complex metal and plastic close tolerance machined parts, tools, and other critical components. It’s our job to make your parts sourcing problems disappear.</p>
-    <p>Diablo Precision is known for:</p>
-    <ul>
-      <li>High-accuracy, complex metal and plastic parts, machined to print</li>
-      <li>High level of automation for 24-hour production and fast turnaround</li>
-      <li>Design for manufacture</li>
-      <li>Working with customers to anticipate future product needs, saving expedite charges and preventing line shortages</li>
-      <li>JIT manufacture and demand-pull ordering (see <a href="services.html">Services</a>)</li>
-    </ul>
-    <p>With Diablo Precision integrated into your workflows, we operate like your in-house machine shop. <a href="contact.html">Contact us</a> for a machining quote.</p>
-  </section>
-  <div class="stats">
-    <div><b class="big">18+</b>million<br>parts delivered</div>
-    <div>American Machinist<b>Best</b>machine shop</div>
-    <div>Lot sizes from<b>1 to 300+</b>thousand</div>
-    <div>Ten year<b>99.48%</b>quality record</div>
+    <div class="copy">
+      <p class="lead">It’s our job to make your parts sourcing problems disappear.</p>
+      <p>We manufacture complex metal and plastic parts, tools and other critical components. Built into your workflow, we operate like your in-house machine shop.</p>
+    </div>
   </div>
-  <aside class="news">
-    <article><h3>Laser marking</h3><div><img src="slide-laser.jpg" alt=""><p>We laser mark complex UID codes and verify them in house.</p></div></article>
-    <article><h3>Environmental responsibility</h3><div><img src="slide-coolant.jpg" alt=""><p>Recycled metals, natural oil and efficient machines. We use less energy and produce faster.</p></div></article>
-    <article><h3>Delivering success</h3><div><img src="gages.jpg" alt=""><p>Stainless steel gold standard gages for an airbag micro-gas initiator manufacturer, with ±.00015 tolerances. The customer could not wait 3 months for parts from Germany.</p></div></article>
-  </aside>
-</div>
+  <div class="wrap gap">
+    <div class="grid">
+      <div class="card"><img src="part-milled.jpg" alt="Milled stainless steel part" loading="lazy"><h3>Machined to print</h3><p>High-accuracy, complex parts in metal and plastic.</p></div>
+      <div class="card"><img src="photo-feeders.jpg" alt="Bar feeders lined up on the shop floor" loading="lazy"><h3>Running 24 hours</h3><p>Automated production means a faster turnaround.</p></div>
+      <div class="card"><img src="gages.jpg" alt="Stainless steel gages" loading="lazy"><h3>Held to ±.00015</h3><p>Gold standard gages for an airbag initiator manufacturer that couldn’t wait 3 months for parts from Germany.</p></div>
+    </div>
+  </div>
+</section>
 
+<section class="stats" aria-label="Diablo Precision by the numbers">
+  <div class="wrap">
+    <div><b>18+ million</b>parts delivered</div>
+    <div><b>300,000+</b>pieces in a lot, or just one</div>
+    <div><b>99.48%</b>ten-year quality record</div>
+    <div><b>10 Best</b>machine shops, American Machinist</div>
+  </div>
+</section>
+
+
+<section class="cta">
+  <div class="wrap">
+    <div><h2>Have a difficult part?</h2><p>Tell us what you need made, the material and how many.</p></div>
+    <a class="button" href="tel:+18316340136">Call (831) 634-0136</a>
+  </div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <img src="footer-logo.gif" width="215" height="304" alt="Made in the USA with American and European sourced raw materials" loading="lazy">
-    <p>DIABLO PRECISION, INC. &nbsp;|&nbsp; 500 Park Center Drive, Suite 8 &nbsp;|&nbsp; Hollister, CA 95023<br><a href="mailto:info@diabloprecision.com">Email Diablo</a> &nbsp;|&nbsp; Phone (831) 634-0136 &nbsp;|&nbsp; Fax (831) 634-0103<br>© 2026 Diablo Precision, Inc. All rights reserved.</p>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=500+Park+Center+Drive+Suite+8+Hollister+CA+95023"><img src="map.gif" width="275" height="324" alt="Directions to Diablo Precision in Hollister, California" loading="lazy"></a>
+    <div>
+      <img class="logo" src="logo.png" width="273" height="121" alt="" loading="lazy">
+      <p>Made in the USA with American and European sourced raw materials.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="quality.html">Quality</a>
+      <a href="industries.html">Industries</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div>
+      <p>500 Park Center Drive, Suite 8<br>Hollister, CA 95023</p>
+      <p><a href="tel:+18316340136">(831) 634-0136</a><br><a href="mailto:info@diabloprecision.com">info@diabloprecision.com</a></p>
+      <p>© 2026 Diablo Precision, Inc.</p>
+    </div>
   </div>
 </footer>
 
 <script>
-var slides = document.querySelectorAll(".slide");
-var dots = document.querySelector(".dots");
-var current = 0;
-function show(n) {
-  current = n;
-  slides.forEach(function (s, i) {
-    s.classList.toggle("on", i === n);
-    dots.children[i].setAttribute("aria-current", i === n);
-  });
-}
-var timer;
-slides.forEach(function (s, i) {
-  var b = document.createElement("button");
-  b.type = "button";
-  b.setAttribute("aria-label", "Photo " + (i + 1));
-  b.onclick = function () { clearInterval(timer); show(i); };
-  dots.appendChild(b);
-});
-show(0);
-if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  timer = setInterval(function () { show((current + 1) % slides.length); }, 6000);
-}
+var menu = document.querySelector(".menu");
+menu.onclick = function () {
+  var open = document.getElementById("nav").classList.toggle("open");
+  menu.setAttribute("aria-expanded", open);
+};
 </script>
 
 </body>

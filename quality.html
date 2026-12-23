@@ -8,33 +8,46 @@
 <link rel="canonical" href="https://diabloprecision.com/quality.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Montserrat:wght@400;700&display=swap">
-<link rel="stylesheet" href="classic.css?v=2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap">
+<link rel="stylesheet" href="classic.css?v=4">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a href="classic.html"><img src="logo.png" width="273" height="121" alt="Diablo Precision, Inc."></a>
-    <nav aria-label="Main">
+    <a href="classic.html"><img src="logo.png" width="273" height="121" alt="Diablo Precision, Inc. home"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="facilities.html">Facilities</a>
       <a href="quality.html" aria-current="page">Quality</a>
-      <a href="industries.html">Industries Served</a>
-      <a href="contact.html">Contact</a>
+      <a href="industries.html">Industries</a>
+      <a class="button" href="contact.html">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
-<div class="strip"><img src="slide-laser.jpg" alt=""></div>
-<div class="wrap inner">
-<section><div class="panel">
-  <h1>Quality</h1>
-  <div class="body">
-    <p>We never hand grind tooling. Worn tools are replaced with identical ones, which means faster changeovers and predictable product life. Our Zeiss CNC CMM measures parts with no human influence on the result.</p>
-    <dl class="list">
+<section class="hero">
+  <img src="photo-cmm.jpg" alt="">
+  <div class="wrap"><h1>Quality</h1><p>Everything we make is inspected before it ships.</p></div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <h2>Consistent from the first part to the last</h2>
+    <div class="copy">
+      <p>We never hand grind tooling. Worn tools are replaced with identical ones, which means faster changeovers and predictable product life.</p>
+      <p>Our Zeiss CNC CMM measures parts with no human influence on the result. Materials and processes are fully traceable, and your own quality staff can inspect parts here before we ship.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="wrap">
+    <h2 class="head">Inspection equipment</h2>
+    <dl class="facts">
       <div><dt>Zeiss Contura G2</dt><dd>Coordinate measuring machine</dd></div>
       <div><dt>Mitutoyo SJ-401</dt><dd>Surface finish tester</dd></div>
       <div><dt>Mitutoyo HR-500</dt><dd>Rockwell hardness tester</dd></div>
@@ -42,27 +55,47 @@
       <div><dt>Webscan TruCheck</dt><dd>UID verifier</dd></div>
       <div><dt>S-T Industries</dt><dd>Optical comparator</dd></div>
     </dl>
-    <p class="after">Materials and processes are fully traceable. Your own quality staff can also inspect parts here before we ship them.</p>
   </div>
-</div></section>
-<aside>
-  <div class="stats">
-    <div><b class="big">18+</b>million<br>parts delivered</div>
-    <div>American Machinist<b>Best</b>machine shop</div>
-    <div>Lot sizes from<b>1 to 300+</b>thousand</div>
-    <div>Ten year<b>99.48%</b>quality record</div>
+</section>
+
+
+<section class="cta">
+  <div class="wrap">
+    <div><h2>Have a difficult part?</h2><p>Tell us what you need made, the material and how many.</p></div>
+    <a class="button" href="tel:+18316340136">Call (831) 634-0136</a>
   </div>
-</aside>
-</div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <img src="footer-logo.gif" width="215" height="304" alt="Made in the USA with American and European sourced raw materials" loading="lazy">
-    <p>DIABLO PRECISION, INC. &nbsp;|&nbsp; 500 Park Center Drive, Suite 8 &nbsp;|&nbsp; Hollister, CA 95023<br><a href="mailto:info@diabloprecision.com">Email Diablo</a> &nbsp;|&nbsp; Phone (831) 634-0136 &nbsp;|&nbsp; Fax (831) 634-0103<br>© 2026 Diablo Precision, Inc. All rights reserved.</p>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=500+Park+Center+Drive+Suite+8+Hollister+CA+95023"><img src="map.gif" width="275" height="324" alt="Directions to Diablo Precision in Hollister, California" loading="lazy"></a>
+    <div>
+      <img class="logo" src="logo.png" width="273" height="121" alt="" loading="lazy">
+      <p>Made in the USA with American and European sourced raw materials.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="quality.html">Quality</a>
+      <a href="industries.html">Industries</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div>
+      <p>500 Park Center Drive, Suite 8<br>Hollister, CA 95023</p>
+      <p><a href="tel:+18316340136">(831) 634-0136</a><br><a href="mailto:info@diabloprecision.com">info@diabloprecision.com</a></p>
+      <p>© 2026 Diablo Precision, Inc.</p>
+    </div>
   </div>
 </footer>
+
+<script>
+var menu = document.querySelector(".menu");
+menu.onclick = function () {
+  var open = document.getElementById("nav").classList.toggle("open");
+  menu.setAttribute("aria-expanded", open);
+};
+</script>
 
 </body>
 </html>
